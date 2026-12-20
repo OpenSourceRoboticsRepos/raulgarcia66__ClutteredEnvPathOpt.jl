@@ -220,6 +220,6 @@ defaults). `DEMO_SOLVE_SEEDS=none` skips Part B.
 
 ## Reviewer note (2026-12-21)
 
-Checked: the logs of runs 1 and 3 print `[demo] RESULT: PASS` with the 1-obstacle reduction 34.89 % against 35.00 % and 0 of 207 invalid covers; the `instances.tsv` outputs of runs 1 and 3 are identical apart from timing columns. The `solves.tsv` output of run 3 shows all three formulations at TIME_LIMIT (300 s) with relative gaps 4.90 / 4.28 / 4.50 and 19 footsteps each.
+Checked: the logs of runs 1 and 3 print `[demo] RESULT: PASS` with the 1-obstacle reduction 34.89 % against 35.00 % and 0 of 207 invalid covers; the `instances.tsv` outputs of runs 1 and 3 are byte-identical. The `solves.tsv` output of run 3 shows all three formulations at TIME_LIMIT (300 s) with relative gaps 4.90 / 4.28 / 4.50 and 19 footsteps each.
 
 The result stays `partial`: the combinatorial part (Tables I and III, Table II sizes) is reproduced, but the paper's main result, the Gurobi solve-time comparison of Table II, is not: SCIP replaced the licensed Gurobi, only scenario 47 was solved, and no formulation reached the 5 % gap within 300 s.
